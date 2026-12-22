@@ -1,8 +1,13 @@
+/* Letras de espera com a mesma largura das definitivas: o texto nao pula quando a fonte chega */
+@font-face { font-family: "Espera Serif"; src: local("Georgia"), local("Gelasio"); size-adjust: 112.5%; ascent-override: 93%; descent-override: 33%; line-gap-override: 0%; }
+@font-face { font-family: "Espera Serif 2"; src: local("Times New Roman"), local("Liberation Serif"), local("Tinos"); size-adjust: 122%; ascent-override: 86%; descent-override: 30%; line-gap-override: 0%; }
+@font-face { font-family: "Espera Sans"; src: local("Arial"), local("Liberation Sans"), local("Arimo"); size-adjust: 101.6%; ascent-override: 95%; descent-override: 25%; line-gap-override: 0%; }
+
 :root {
   --uva: #4a1f3d; --noite: #321428; --creme: #fbf6ee; --rosa: #ead7df; --pessego: #f3b98c;
   --cor-marca: var(--uva); --cor-marca-escura: var(--noite); --cor-fundo: var(--creme); --cor-apoio: #fff;
   --cor-texto: #2a1a25; --cor-texto-suave: #675560; --cor-linha: #e0d3cd;
-  --fonte-titulo: "Young Serif", Georgia, serif; --fonte-texto: "Instrument Sans", system-ui, sans-serif;
+  --fonte-titulo: "Young Serif", "Espera Serif", "Espera Serif 2", serif; --fonte-texto: "Instrument Sans", "Espera Sans", system-ui, sans-serif;
   --t-1: clamp(2.35rem, 1.5rem + 3vw, 3.9rem);
   --t-2: clamp(1.75rem, 1.3rem + 1.6vw, 2.55rem);
   --secao: clamp(2.75rem, 2rem + 2.4vw, 4.25rem);
