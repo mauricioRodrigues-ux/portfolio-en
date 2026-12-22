@@ -32,6 +32,7 @@
 </script>
 <script src="../../kit/config.js"></script>
 <script src="../../kit/kit.js" defer></script>
+<script src="../fields.js" defer></script>
 </head>
 <body>
 
@@ -79,7 +80,7 @@
         <label><input type="radio" name="p" value="nao"><span>I don't</span></label>
       </fieldset>
       <div class="campo" id="campo-uso">
-        <label for="uso">Already used this year <output id="uso-v" for="uso">$0</output></label>
+        <label for="uso">Benefits used this year <output id="uso-v" for="uso">$0 of $1,500</output></label>
         <input id="uso" type="range" min="0" max="1500" step="50" value="0">
       </div>
     </div>
@@ -129,7 +130,7 @@
     </div>
     <form data-kit-form data-kit-local="booking_form" action="#" method="post">
       <label>Name <input name="name" autocomplete="name" required></label>
-      <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Phone <input name="phone" type="tel" autocomplete="tel" pattern="\(\d{3}\) \d{3}-\d{4}" title="Ten digits, area code first" required></label>
       <label>I need <select name="treatment" id="f-t"><option value="checkup">Check-up and cleaning</option><option value="filling">A filling</option><option value="removal">A tooth removed</option><option value="crown">A crown</option><option value="other">Something else</option></select></label>
       <label>Dental plan <select name="plan" id="f-p"><option value="sim">I have one</option><option value="nao">I don't have one</option></select></label>
       <button class="botao" type="submit">Book a visit</button>
@@ -170,7 +171,7 @@
     var franquia = t.pct === 1 ? 0 : 50;
     var cheio = tem ? t.pct * (t.preco - franquia) : 0;
     var plano = Math.min(cheio, 1500 - uso), voce = t.preco - plano;
-    $('uso-v').textContent = usd(uso);
+    $('uso-v').textContent = usd(uso) + ' of $1,500';
     $('campo-uso').hidden = !tem; $('l-plano').hidden = !tem;
     $('rotulo').textContent = 'Your part of ' + t.nome;
     $('v-voce').textContent = usd(voce); $('v-preco').textContent = usd(t.preco); $('v-plano').textContent = usd(plano);

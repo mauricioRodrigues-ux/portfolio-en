@@ -88,3 +88,4 @@ details p { margin: .5rem 0 0; }
   .fone { font-size: .95rem; } .marca { font-size: 1.05rem; }
 }
 @media (max-width: 420px) { form { grid-template-columns: 1fr; } }
+#uso-v { white-space: nowrap; }
