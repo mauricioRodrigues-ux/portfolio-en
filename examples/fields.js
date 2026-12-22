@@ -1,7 +1,7 @@
 /* US phone and ZIP fields: digits only, stops at the right length, formats as you type. */
 document.addEventListener('input', function (e) {
   var i = e.target, phone = i.type === 'tel';
-  if (!phone && i.name !== 'zip') return;
+  if (!phone && !/zip$/.test(i.name)) return;
   var before = i.value.slice(0, i.selectionStart).replace(/\D/g, '').length;
   var n = i.value.replace(/\D/g, '');
   if (phone && n[0] === '1') { n = n.slice(1); before = Math.max(before - 1, 0); } // +1 from autofill

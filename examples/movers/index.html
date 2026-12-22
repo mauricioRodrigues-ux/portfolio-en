@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movers in Boise, ID | Pell &amp; Daughters Moving</title>
+<meta name="description" content="Concept page: Boise movers who plan the truck with you. Add your furniture and see the truck size, the crew, the hours and the most you'd pay.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141f49">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pell &amp; Daughters Moving: load the truck first">
+<meta property="og:description" content="Add your furniture and see the truck, the crew and the most you'd pay. Concept page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231f2f6b'/%3E%3Cpath d='M7 8h18v16H7zM7 16h18M16 8v8M12 16v8' fill='none' stroke='%23d5e35a' stroke-width='2.500'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@700&display=swap">
+<link rel="stylesheet" href="../../base.css">
+<link rel="stylesheet" href="cliente.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovingCompany",
+  "name": "Pell & Daughters Moving",
+  "description": "Fictional company used as a design concept.",
+  "telephone": "+12085550173",
+  "address": { "@type": "PostalAddress", "addressLocality": "Boise", "addressRegion": "ID", "addressCountry": "US" },
+  "areaServed": ["Boise", "Meridian", "Nampa", "Eagle"]
+}
+</script>
+<script src="../../kit/config.js"></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="../fields.js" defer></script>
+</head>
+<body>
+
+<p class="aviso">Concept project. The company, prices and phone number are fictional.</p>
+
+<header class="topo">
+  <a class="marca" href="#hero">Pell &amp; Daughters Moving</a>
+  <nav aria-label="Sections">
+    <a href="#load">Load the truck</a>
+    <a href="#day">Moving day</a>
+    <a href="#keep">What to keep with you</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <a class="fone" href="tel:+12085550173" data-kit-local="header">(208) 555-0173</a>
+</header>
+
+<main>
+  <section id="hero" data-kit-local="hero">
+    <div>
+      <h1>Boise movers who know it fits before the truck shows up.</h1>
+      <p>Add your furniture to the truck below. You'll see the size we'd send, how many of us would come and the most you'd pay.</p>
+      <div class="acoes">
+        <a class="botao fita" href="#load">Load the truck</a>
+        <a class="ligar" href="tel:+12085550173">Or call (208) 555-0173</a>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1707407087163-7ab35bca9ffc?w=1100&h=900&q=62&auto=format&fit=crop"
+      srcset="https://images.unsplash.com/photo-1707407087163-7ab35bca9ffc?w=700&h=573&q=58&auto=format&fit=crop 700w, https://images.unsplash.com/photo-1707407087163-7ab35bca9ffc?w=1100&h=900&q=62&auto=format&fit=crop 1100w"
+      sizes="(max-width: 860px) 100vw, 46vw" width="1100" height="900" fetchpriority="high" alt="Inside of a moving truck: stacked boxes, wrapped furniture and blue moving blankets">
+  </section>
+
+  <section id="load" data-kit-local="truck">
+    <div>
+      <h2>Load the truck</h2>
+      <fieldset class="casas">
+        <legend>My place is a</legend>
+        <button type="button" data-c="studio">Studio</button>
+        <button type="button" data-c="um">1-bed</button>
+        <button type="button" data-c="dois" aria-pressed="true">2-bed</button>
+        <button type="button" data-c="tres">3-bed</button>
+      </fieldset>
+      <ul class="itens" id="itens"></ul>
+      <label class="escada"><input type="checkbox" id="escada"> Stairs at either end</label>
+    </div>
+    <div class="plano">
+      <div class="rua" aria-hidden="true">
+        <div class="cabine"><span class="roda"></span></div>
+        <div class="bau" id="bau"><div class="carga" id="carga"></div><span class="roda"></span></div>
+      </div>
+      <div class="conta" aria-live="polite">
+        <p class="lotado"><span id="cheio"></span><span id="sobra"></span></p>
+        <dl>
+          <div><dt>Truck</dt><dd id="v-truck"></dd></div>
+          <div><dt>Crew</dt><dd id="v-crew"></dd></div>
+          <div><dt>Time</dt><dd id="v-hora"></dd></div>
+        </dl>
+        <div class="fecho">
+          <p><span id="rotulo">The most you'd pay for this list</span><b id="v-preco"></b></p>
+          <a class="botao" href="#book" id="levar">Hold a date for this</a>
+        </div>
+      </div>
+    </div>
+    <p class="nota">An example for a move inside the Boise area, at $65 an hour per mover with the truck, fuel and blankets included. Volumes are typical sizes for each item. Drive time over 30 minutes is added before you book.</p>
+  </section>
+
+  <section id="day" data-kit-local="day">
+    <div>
+      <h2>Moving day, start to finish</h2>
+      <dl class="dia">
+        <div><dt>The week before</dt><dd>We call and go through your list. If you've added a piano, we plan for it then.</dd></div>
+        <div><dt>8:00 am</dt><dd>You walk us through the rooms and point out what worries you. Door frames and stair rails get covered first.</dd></div>
+        <div><dt>Loading</dt><dd>Every piece of furniture goes out in a blanket. Screws go in a labeled bag taped to the piece they came from.</dd></div>
+        <div><dt>The new place</dt><dd>Beds first. They're put together before the boxes come in, so you can sleep there tonight.</dd></div>
+        <div><dt>Before we go</dt><dd>You look inside the empty truck with us. Then you pay.</dd></div>
+      </dl>
+    </div>
+    <img loading="lazy" src="https://images.unsplash.com/photo-1783473007464-1dbf2ff30dec?w=900&h=900&q=66&auto=format&fit=crop&crop=focalpoint&fp-x=.8&fp-y=.5&fp-z=1.9" width="900" height="900" alt="Two movers carrying a wrapped piece of furniture up the steps of a house">
+  </section>
+
+  <section id="keep" data-kit-local="keep">
+    <h2>What stays off the truck</h2>
+    <div>
+      <h3>Keep these with you</h3>
+      <ul class="lista-linha">
+        <li>Medicine, glasses and phone chargers</li>
+        <li>Passports, leases and closing papers</li>
+        <li>Jewelry, cash and the house keys</li>
+      </ul>
+    </div>
+    <div>
+      <h3>We can't carry these</h3>
+      <ul class="lista-linha">
+        <li>Propane tanks, even empty ones</li>
+        <li>Gasoline, paint and pool chemicals</li>
+        <li>Ammunition and fireworks</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="book" data-kit-local="booking">
+    <div>
+      <h2>Hold a date</h2>
+      <p>We call back the same working day to confirm the date and your list. No deposit until then.</p>
+      <p id="lista"></p>
+    </div>
+    <form data-kit-form data-kit-local="booking_form" action="#" method="post">
+      <label class="largo">Name <input name="name" autocomplete="name" required></label>
+      <label class="largo">Phone <input name="phone" type="tel" autocomplete="tel" pattern="\(\d{3}\) \d{3}-\d{4}" title="Ten digits, area code first" required></label>
+      <label>Moving from, ZIP <input name="from_zip" inputmode="numeric" pattern="\d{5}" title="Five digits" required></label>
+      <label>Moving to, ZIP <input name="to_zip" inputmode="numeric" pattern="\d{5}" title="Five digits" required></label>
+      <label class="largo">Moving date <input name="date" type="date" required></label>
+      <button class="botao fita largo" type="submit">Hold this date</button>
+      <input type="hidden" name="list" id="f-lista">
+      <p class="enviado" role="status" hidden></p>
+    </form>
+  </section>
+
+  <section id="faq" data-kit-local="faq">
+    <h2>Before you book</h2>
+    <div>
+      <details open><summary>What if it takes longer than you said?</summary><p>For the same list, you pay the number you saw. If we finish early, you pay for the hours we worked.</p></details>
+      <details><summary>What happens if something breaks?</summary><p>Tell us before we leave or within seven days. We repair it, or replace it with one of the same kind. Send photos of anything valuable when we call, so it's on the list.</p></details>
+      <details><summary>Can you pack for us?</summary><p>Yes, the day before. A two-bedroom place takes two people about five hours, and we bring the boxes.</p></details>
+      <details><summary>What if it snows?</summary><p>We bring salt and floor runners. If the roads close, we move your date at no charge.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p><strong>Pell &amp; Daughters Moving</strong> · Boise, ID · <a href="tel:+12085550173">(208) 555-0173</a></p>
+  <p>Fictional company, designed and built by Mauricio Rodrigues. Photos from Unsplash.</p>
+</footer>
+
+<script>
+(function () {
+  var d = document, $ = function (i) { return d.getElementById(i); };
+  /* pes cubicos por unidade; "Boxes" conta de 10 em 10 */
+  var ITENS = [
+    { id: 'bed', nome: 'Beds', um: 'Bed', v: 65, max: 6 },
+    { id: 'sofa', nome: 'Sofas', um: 'Sofa', v: 50, max: 4 },
+    { id: 'dresser', nome: 'Dressers', um: 'Dresser', v: 35, max: 6 },
+    { id: 'table', nome: 'Table with chairs', um: 'Table', v: 55, max: 3 },
+    { id: 'desk', nome: 'Desks', um: 'Desk', v: 30, max: 4 },
+    { id: 'appliance', nome: 'Large appliances', um: 'Fridge', v: 45, max: 5, cor: 'claro' },
+    { id: 'box', nome: 'Boxes', um: 'Boxes', v: 35, max: 12, x: 10, cor: 'caixa' }
+  ];
+  var CASAS = {
+    studio: [1, 0, 1, 0, 1, 0, 2], um: [1, 1, 1, 1, 1, 0, 3], dois: [2, 1, 2, 1, 1, 1, 5], tres: [3, 2, 4, 1, 2, 3, 8]
+  };
+  var CAMINHOES = [[16, 800], [20, 1000], [26, 1600]];
+  var q = CASAS.dois.slice();
+  var usd = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+
+  ITENS.forEach(function (t, k) {
+    var li = d.createElement('li');
+    li.innerHTML = '<span>' + t.nome + '</span><span class="passo"><button type="button" data-k="' + k + '" data-s="-1" aria-label="Remove: ' + t.nome + '">−</button><output></output><button type="button" data-k="' + k + '" data-s="1" aria-label="Add: ' + t.nome + '">+</button></span>';
+    $('itens').append(li);
+  });
+
+  function calc() {
+    var vol = 0, pecas = [];
+    ITENS.forEach(function (t, k) {
+      vol += t.v * q[k];
+      for (var i = 0; i < q[k]; i++) pecas.push(t);
+      var li = $('itens').children[k], b = li.querySelectorAll('button');
+      li.querySelector('output').textContent = q[k] * (t.x || 1);
+      b[0].disabled = q[k] === 0; b[1].disabled = q[k] === t.max;
+    });
+    var c = CAMINHOES.find(function (x) { return vol <= x[1] * .95; }), dois = !c;
+    c = c || CAMINHOES[2];
+    var gente = vol <= 450 ? 2 : vol <= 1000 ? 3 : 4;
+    var horas = Math.max(2, Math.ceil((1 + vol / (gente * 90)) * ($('escada').checked ? 1.2 : 1) * 2) / 2);
+    var cheio = Math.min(1, vol / c[1]);
+
+    /* colunas de altura cheia: a area de cada bloco e proporcional ao volume real */
+    $('bau').style.width = c[0] / 26 * 84 + '%';
+    var carga = $('carga'); carga.textContent = '';
+    var alvo = c[1] * .15, col = [], soma = 0;
+    function fecha() {
+      if (!col.length) return;
+      var ult = carga.lastChild;
+      if (ult && soma < alvo * .5) { /* sobra pequena entra na ultima coluna */ col = ult.pecas.concat(col); soma += ult.soma; ult.remove(); }
+      var e = d.createElement('div'); e.className = 'coluna'; e.style.width = soma / Math.max(vol, c[1]) * 100 + '%';
+      col.forEach(function (t) { var i = d.createElement('i'); i.style.height = t.v / soma * 100 + '%'; i.className = t.cor || ''; i.textContent = t.um; e.append(i); });
+      e.pecas = col; e.soma = soma; carga.append(e); col = []; soma = 0;
+    }
+    pecas.forEach(function (t) { col.push(t); soma += t.v; if (soma >= alvo) fecha(); }); fecha();
+    carga.querySelectorAll('i').forEach(function (i) { if (i.scrollWidth > i.clientWidth || i.clientHeight < 13) i.textContent = ''; });
+
+    $('cheio').textContent = dois ? 'More than one truck' : vol ? 'Truck ' + Math.round(cheio * 100) + '% full' : 'The truck is empty';
+    var mais = Math.floor((c[1] * .95 - vol) / 35);
+    $('sobra').textContent = dois || !vol || mais < 1 ? '' : 'Room for ' + mais * 10 + ' more boxes';
+    $('v-truck').textContent = dois ? 'Two trucks' : c[0] + ' ft';
+    $('v-crew').textContent = dois ? 'By phone' : gente + ' movers';
+    $('v-hora').textContent = dois ? 'By phone' : horas + ' hours';
+    $('rotulo').textContent = dois ? 'This one needs a conversation' : 'The most you\'d pay for this list';
+    $('v-preco').textContent = dois ? 'Call us' : vol ? usd(Math.ceil(gente * 65 * horas / 5) * 5) : '$0';
+    var nomes = ITENS.map(function (t, k) { return q[k] ? q[k] * (t.x || 1) + ' ' + (q[k] === 1 && !t.x ? (t.id === 'table' ? 'table with chairs' : t.id === 'appliance' ? 'large appliance' : t.um.toLowerCase()) : t.id === 'table' ? 'tables with chairs' : t.nome.toLowerCase()) : 0; }).filter(Boolean);
+    $('lista').textContent = vol ? 'Your list: ' + nomes.join(', ') + ($('escada').checked ? ', with stairs' : '') + '.' : 'Your list is empty. You can tell us on the phone.';
+    $('f-lista').value = nomes.join(', ');
+  }
+  $('itens').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    q[b.dataset.k] += +b.dataset.s;
+    d.querySelectorAll('[data-c]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    calc();
+  });
+  d.querySelector('.casas').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-c]'); if (!b) return;
+    q = CASAS[b.dataset.c].slice();
+    d.querySelectorAll('[data-c]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    calc();
+  });
+  $('escada').addEventListener('change', calc); calc();
+  d.querySelector('form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var o = this.querySelector('.enviado');
+    o.hidden = false;
+    o.textContent = 'This is a concept page, so nothing was sent. On a live site the office gets this request with the list and the ad that brought it.';
+  });
+})();
+</script>
+</body>
+</html>
