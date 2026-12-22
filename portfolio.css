@@ -59,8 +59,11 @@ figcaption { font-size: var(--t-pequeno); color: var(--cor-texto-suave); margin-
 
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; vertical-align: top; padding: .8rem 1.75rem .8rem 0; border-bottom: 1px solid var(--cor-linha); }
-thead th { font-size: 1.2rem; border-bottom: 2px solid var(--petroleo); }
-tbody th { width: 9.5rem; font-weight: 500; color: var(--cor-texto-suave); }
+thead th { font-size: var(--t-pequeno); color: var(--cor-texto-suave); padding-block: .4rem; border-bottom: 2px solid var(--petroleo); }
+td:nth-child(3), td:nth-child(4) { width: 25%; }
+td { font-size: .97rem; line-height: 1.5; }
+.comece { margin: 1rem 0 0; max-width: none; font-weight: 700; }
+tbody th { width: 9rem; font-size: 1.15rem; line-height: 1.25; }
 
 main > #how { background: var(--petroleo); color: #fff; display: grid; grid-template-columns: 240px 1fr; gap: clamp(1.75rem, 5vw, 4rem); align-items: center; }
 #how img { border-radius: var(--raio); width: 100%; }
@@ -77,9 +80,9 @@ main > #how { background: var(--petroleo); color: #fff; display: grid; grid-temp
   thead { position: absolute; clip-path: inset(50%); }
   table, tbody { display: block; }
   tr { display: grid; padding: .8rem 0; border-bottom: 1px solid var(--cor-linha); }
-  tbody th, td { display: block; border: 0; padding: .15rem 0; width: auto; }
+  tbody th, td { display: block; border: 0; padding: .2rem 0; width: auto !important; }
   tbody th { font-weight: 700; color: var(--cor-texto); font-size: 1.1rem; }
   td::before { font-weight: 700; display: block; font-size: var(--t-pequeno); color: var(--petroleo); }
-  td:nth-child(2)::before { content: "Tracking setup"; } td:nth-child(3)::before { content: "Landing page with tracking"; }
+  td::before { content: attr(data-r); }
   main > #how { grid-template-columns: 1fr; } #how img { width: 140px; }
 }
