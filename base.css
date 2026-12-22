@@ -1,0 +1,106 @@
+/*
+ * kit-lp · base.css · v1
+ * Só a base: reset, tokens e as regras de foto do Mauricio.
+ * O visual de cada cliente vai em cliente.css, por cima deste.
+ */
+
+:root {
+  /* Cores: vêm do logo do cliente, em ordem fixa que se repete (marca escura, branco, bege). */
+  --cor-marca: #5a1f24;
+  --cor-marca-escura: #3b1418;
+  --cor-fundo: #ffffff;
+  --cor-apoio: #f3ece3;
+  --cor-texto: #1f1b18;
+  --cor-texto-suave: #5c544d;
+  --cor-linha: #e2d9ce;
+
+  --fonte-titulo: system-ui, sans-serif;
+  --fonte-texto: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Escala de tipo fluida: do celular (390) ao notebook (1366). */
+  --t-1: clamp(2.1rem, 1.4rem + 3vw, 3.6rem);
+  --t-2: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem);
+  --t-3: clamp(1.15rem, 1.05rem + .4vw, 1.35rem);
+  --t-texto: 1.0625rem;
+  --t-pequeno: .875rem;
+
+  --espaco: clamp(1rem, .8rem + 1vw, 1.5rem);
+  --secao: clamp(3rem, 2rem + 4vw, 5.5rem);
+  --largura: 1120px;
+  --raio: 6px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font: var(--t-texto)/1.6 var(--fonte-texto);
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
+  text-rendering: optimizeLegibility;
+  overflow-wrap: break-word; /* e-mail ou link comprido não estoura o celular */
+}
+img, svg, video { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: var(--fonte-titulo); line-height: 1.12; margin: 0 0 .5em; text-wrap: balance; }
+h1 { font-size: var(--t-1); }
+h2 { font-size: var(--t-2); }
+h3 { font-size: var(--t-3); }
+p { margin: 0 0 1em; max-width: 62ch; text-wrap: pretty; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--cor-marca); outline-offset: 3px; }
+
+main > section { padding: var(--secao) max(var(--espaco), calc((100% - var(--largura)) / 2)); }
+
+/* Botão: retangular, um verbo só. Sem pulsar, sem brilho. */
+.botao {
+  display: inline-flex; align-items: center; gap: .5em;
+  padding: .85em 1.4em;
+  background: var(--cor-marca); color: #fff;
+  font-weight: 600; text-decoration: none;
+  border-radius: var(--raio);
+  transition: background-color .15s;
+}
+.botao:hover { background: var(--cor-marca-escura); }
+.botao svg { flex: none; width: 1.25em; height: 1.25em; } /* ícone nunca cortado */
+
+/* Listas e tabelas com linha fina. */
+.lista-linha { list-style: none; padding: 0; margin: 0; }
+.lista-linha li { padding: .75em 0; border-bottom: 1px solid var(--cor-linha); }
+
+details { border-bottom: 1px solid var(--cor-linha); padding: .9em 0; }
+summary { cursor: pointer; font-weight: 600; }
+
+/*
+ * Fotos: nunca corte seco.
+ * .foto-quadro  quadro com cantos e respiro em volta.
+ * .foto-funde   funde com o fundo em TODAS as bordas (inclusive a de baixo e a da direita).
+ * .foto-chao    recorte de produto apoiado numa superfície, com sombra de contato.
+ */
+.foto-quadro { border-radius: var(--raio); overflow: hidden; }
+.foto-funde {
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  mask-composite: intersect;
+}
+.foto-chao { filter: drop-shadow(0 14px 10px rgba(0, 0, 0, .18)); }
+
+.topo, .rodape { padding: var(--espaco) max(var(--espaco), calc((100% - var(--largura)) / 2)); }
+.topo { display: flex; align-items: center; justify-content: space-between; gap: var(--espaco); }
+.topo nav { display: flex; gap: 1.25em; font-size: var(--t-pequeno); }
+.topo nav a { text-decoration: none; }
+.rodape { font-size: var(--t-pequeno); color: var(--cor-texto-suave); border-top: 1px solid var(--cor-linha); }
+.rodape p { max-width: none; }
+
+@media (max-width: 640px) {
+  .topo nav { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

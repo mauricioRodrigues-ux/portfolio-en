@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad tracking and landing pages | Mauricio Rodrigues</title>
+<meta name="description" content="Ad tracking for local businesses, installed and tested: Google Analytics, Google Ads and Meta. Landing pages built for paid traffic.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a2a32">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ad tracking you can check yourself | Mauricio Rodrigues">
+<meta property="og:description" content="Calls, forms and bookings, matched to the ad that brought them.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a2a32'/%3E%3Cpath d='M7 24V9l9 9 9-9v15' fill='none' stroke='%23f4c145' stroke-width='3.500'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Spline+Sans+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#try">Mauricio Rodrigues</a>
+  <nav aria-label="Sections">
+    <a href="#proof">Proof</a>
+    <a href="#work">Work</a>
+    <a href="#services">What you get</a>
+    <a href="#how">How I work</a>
+  </nav>
+</header>
+
+<main>
+  <section id="try">
+    <div class="abre">
+      <h1>Find out which ad made the phone ring.</h1>
+      <p>I set up tracking for local businesses that pay for ads. Taps to call, forms and bookings show up in Google Analytics, Google Ads and Meta, next to the ad that brought them.</p>
+      <p class="convite">Try it. Pick where the visitor came from, then act like a customer.</p>
+    </div>
+
+    <div class="banca">
+      <fieldset class="origem">
+        <legend>Visitor came from</legend>
+        <label><input type="radio" name="o" value="google" checked><span>Google ad</span></label>
+        <label><input type="radio" name="o" value="insta"><span>Instagram ad</span></label>
+        <label><input type="radio" name="o" value="direto"><span>No ad</span></label>
+      </fieldset>
+      <label class="aceite"><input type="checkbox" id="aceite" checked> Accepted cookies</label>
+
+      <div class="acoes" role="group" aria-label="Customer actions">
+        <button type="button" data-a="phone">Call</button>
+        <button type="button" data-a="booking">Book a visit</button>
+        <button type="button" data-a="form">Send the form</button>
+      </div>
+
+      <dl class="registro" aria-live="polite">
+        <div><dt>Google Analytics</dt><dd id="r-ga"></dd></div>
+        <div><dt>Google Ads</dt><dd id="r-ads"></dd></div>
+        <div><dt>Meta</dt><dd id="r-meta"></dd></div>
+      </dl>
+      <p class="obs">A simulation of what my script does on a live site. Nothing leaves this page.</p>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div>
+      <h2>You get screenshots, not my word for it</h2>
+      <p>Before I call a setup finished, I click every button as a customer would and send you what each platform received. These two are from tests on my own accounts, December 22, 2026.</p>
+      <ul class="lista-linha">
+        <li>Visitor taps the button and the page closes right away: <strong>still recorded</strong></li>
+        <li>Visitor leaves and comes back later without the ad link: <strong>still credited to the ad</strong></li>
+        <li>Visitor declines cookies: <strong>no cookies set, nothing sent to Meta</strong></li>
+      </ul>
+    </div>
+    <div class="provas">
+      <figure><img loading="lazy" src="img/ga4.webp" width="288" height="153" alt="Google Analytics event list: generate_lead 8, page_view 4"><figcaption>Google Analytics. <b>generate_lead</b> is a customer action: 8 of them.</figcaption></figure>
+      <figure><img loading="lazy" src="img/meta.webp" width="400" height="164" alt="Meta Events Manager listing Contact, Lead and PageView as processed"><figcaption>Meta. Contact, Lead and PageView, all processed. My account is in Portuguese.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Pages to click around in</h2>
+    <article>
+      <a class="tela" href="examples/hvac/"><img loading="lazy" src="img/hvac.webp" width="1093" height="554" alt="Harlow & Pike page: AC and furnace repair in Dayton"></a>
+      <div>
+        <h3><a href="examples/hvac/">Harlow &amp; Pike, heating and air</a></h3>
+        <p>People with a broken AC want to know if it's worth fixing. The page does that arithmetic with them, then sends the numbers along with the booking.</p>
+        <p class="tipo">Concept project</p>
+      </div>
+    </article>
+    <article>
+      <a class="tela" href="examples/dentist/"><img loading="lazy" src="img/dentist.webp" width="1093" height="554" alt="Marlowe Street Dental page"></a>
+      <div>
+        <h3><a href="examples/dentist/">Marlowe Street Dental</a></h3>
+        <p>The question before booking a dentist is what it will cost. Pick a treatment, with or without a plan, and see your part of the bill.</p>
+        <p class="tipo">Concept project</p>
+      </div>
+    </article>
+    <p class="real">Also live: <a href="https://zamirrodrigues-coder.github.io/powerpro-lp-preview/eletricista-industrial-rev03/">Power Pro</a>, a real industrial electrician in Brazil. Built with a team; I worked on layout and type. In Portuguese.</p>
+  </section>
+
+  <section id="services">
+    <h2>What you get</h2>
+    <table>
+      <thead><tr><th scope="col"></th><th scope="col">Tracking setup</th><th scope="col">Landing page with tracking</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Good for</th><td>You have a site and run ads, but can't tell which ones bring customers</td><td>Your ads send people to a home page or a social profile</td></tr>
+        <tr><th scope="row">Includes</th><td>Google Analytics, Google Ads and Meta events for taps to call, forms and bookings. Cookie banner</td><td>Design, copy and build of one page, fast on phones, plus the full tracking setup</td></tr>
+        <tr><th scope="row">You receive</th><td>Test screenshots and the link settings to paste into your ads</td><td>The same, plus the files. The page is yours</td></tr>
+        <tr><th scope="row">I need from you</th><td>Access as a user on your accounts. Never your password</td><td>Photos, services, prices you're happy to show, and the same access</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="how">
+    <img loading="lazy" src="img/mauricio.webp" width="288" height="288" alt="Mauricio Rodrigues">
+    <div>
+      <h2>One person, in writing</h2>
+      <p>I'm Mauricio, a developer in southern Brazil who also runs Google and Meta ads, so I know what the person reading the report needs from it.</p>
+      <p>We agree on the scope and a fixed price before I start. I work in writing: every decision stays where we can both check it. My day overlaps with office hours in New York.</p>
+      <p><strong>To start, message me on the platform where you found me.</strong> Tell me your website and where you run ads.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><p>Mauricio Rodrigues · Porto Alegre, Brazil</p></footer>
+
+<script>
+(function () {
+  var d = document, $ = function (i) { return d.getElementById(i); };
+  var FONTE = { google: 'google / cpc', insta: 'instagram / paid social', direto: 'direct' };
+  var acao = 'phone';
+  function pinta() {
+    var o = d.querySelector('[name=o]:checked').value, sim = $('aceite').checked;
+    var linhas = {
+      'r-ga': sim ? ['generate_lead', 'by ' + acao + ', from ' + FONTE[o]] : ['', 'Anonymous signal only, no cookie'],
+      'r-ads': o !== 'google' ? ['', 'Not a Google ad click, so no credit'] : sim ? ['conversion', 'credited to the ad that was clicked'] : ['', 'Anonymous signal only, no cookie'],
+      'r-meta': sim ? [acao === 'form' ? 'Lead' : 'Contact', o === 'insta' ? 'can be matched to the Instagram ad' : 'recorded, no Meta ad involved'] : ['', 'Nothing sent']
+    };
+    for (var id in linhas) {
+      var el = $(id); el.textContent = '';
+      if (linhas[id][0]) { var c = d.createElement('code'); c.textContent = linhas[id][0]; el.append(c, ' '); }
+      el.append(linhas[id][1]);
+      el.classList.toggle('vazio', !linhas[id][0]);
+    }
+    d.querySelectorAll('[data-a]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.a === acao); });
+  }
+  d.querySelector('.banca').addEventListener('change', pinta);
+  d.querySelector('.acoes').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-a]'); if (b) { acao = b.dataset.a; pinta(); }
+  });
+  pinta();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dentist in Raleigh, NC, prices up front | Marlowe Street</title>
+<meta name="description" content="Concept page: a Raleigh dentist who shows the price first. Pick a treatment, with or without a dental plan, and see your part of the bill.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#321428">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marlowe Street Dental: the price first">
+<meta property="og:description" content="Pick a treatment and see your part of the bill. Concept page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%234a1f3d'/%3E%3Cpath d='M8 15a8 8 0 0 0 16 0' fill='none' stroke='%23fbf6ee' stroke-width='3.500' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../../base.css">
+<link rel="stylesheet" href="cliente.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Marlowe Street Dental",
+  "description": "Fictional practice used as a design concept.",
+  "telephone": "+19195550168",
+  "address": { "@type": "PostalAddress", "addressLocality": "Raleigh", "addressRegion": "NC", "addressCountry": "US" },
+  "areaServed": ["Raleigh", "Cary", "Garner", "Wake Forest"]
+}
+</script>
+<script src="../../kit/config.js"></script>
+<script src="../../kit/kit.js" defer></script>
+</head>
+<body>
+
+<p class="aviso">Concept project. The practice, prices and phone number are fictional.</p>
+
+<header class="topo">
+  <a class="marca" href="#hero">Marlowe Street Dental</a>
+  <nav aria-label="Sections">
+    <a href="#cost">What it costs</a>
+    <a href="#nervous">Been a while?</a>
+    <a href="#urgent">Urgent</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <a class="fone" href="tel:+19195550168" data-kit-local="header">(919) 555-0168</a>
+</header>
+
+<main>
+  <section id="hero" data-kit-local="hero">
+    <div>
+      <h1>A Raleigh dentist who tells you the price first.</h1>
+      <p>See your part of the bill here, with a dental plan or without one. Then come in, and it's the same number on paper before we start.</p>
+      <div class="acoes">
+        <a class="botao" href="#cost">See what I'd pay</a>
+        <a class="ligar" href="tel:+19195550168">Or call (919) 555-0168</a>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1592275772614-ec71b19e326f?w=1100&h=900&q=62&auto=format&fit=crop&crop=faces"
+      srcset="https://images.unsplash.com/photo-1592275772614-ec71b19e326f?w=700&h=573&q=58&auto=format&fit=crop&crop=faces 700w, https://images.unsplash.com/photo-1592275772614-ec71b19e326f?w=1100&h=900&q=62&auto=format&fit=crop&crop=faces 1100w"
+      sizes="(max-width: 860px) 100vw, 46vw" width="1100" height="900" fetchpriority="high" alt="Woman with curly blond hair laughing outdoors">
+  </section>
+
+  <section id="cost" data-kit-local="cost">
+    <div>
+      <h2>What would I pay?</h2>
+      <fieldset class="opcoes">
+        <legend>I need</legend>
+        <label><input type="radio" name="t" value="checkup"><span>Check-up and cleaning</span></label>
+        <label><input type="radio" name="t" value="filling"><span>A filling</span></label>
+        <label><input type="radio" name="t" value="removal"><span>A tooth removed</span></label>
+        <label><input type="radio" name="t" value="crown" checked><span>A crown</span></label>
+      </fieldset>
+      <fieldset class="opcoes dois">
+        <legend>Dental plan</legend>
+        <label><input type="radio" name="p" value="sim" checked><span>I have one</span></label>
+        <label><input type="radio" name="p" value="nao"><span>I don't</span></label>
+      </fieldset>
+      <div class="campo" id="campo-uso">
+        <label for="uso">Already used this year <output id="uso-v" for="uso">$0</output></label>
+        <input id="uso" type="range" min="0" max="1500" step="50" value="0">
+      </div>
+    </div>
+    <div class="conta" aria-live="polite">
+      <p class="voce"><span id="rotulo">Your part of a crown</span><b id="v-voce">$725</b></p>
+      <div class="barra" aria-hidden="true"><i id="b-plano"></i></div>
+      <dl>
+        <div><dt>Our price</dt><dd id="v-preco">$1,400</dd></div>
+        <div id="l-plano"><dt>Your plan pays</dt><dd id="v-plano">$675</dd></div>
+      </dl>
+      <p id="porque"></p>
+      <a class="botao claro" href="#book" id="levar">Book this visit</a>
+    </div>
+    <p class="nota">An example based on a common plan design: 100% of preventive care, 80% of basic work, 50% of major work, a $50 deductible and a $1,500 yearly limit. Yours may differ, so we check it with your insurer before the visit.</p>
+  </section>
+
+  <section id="nervous" data-kit-local="nervous">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1606811811225-10635e4c9a39?w=1000&h=800&q=60&auto=format&fit=crop" width="1000" height="800" alt="Dentist and patient looking at dental images together on a screen">
+    <div>
+      <h2>Been a few years? You won't get a lecture.</h2>
+      <p>Most people who stay away do it because of the last visit, or the last bill. So these are the house rules.</p>
+      <ul class="lista-linha">
+        <li>Raise a hand and we stop. No need to explain.</li>
+        <li>You look at the same picture we're looking at, sitting up, before anyone suggests a treatment.</li>
+        <li>If something can wait, we say so, and for how long.</li>
+        <li>You can take the written plan home and get a second opinion.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="urgent" data-kit-local="urgent">
+    <div class="cabeca">
+      <h2>If it can't wait</h2>
+      <p>Call and say it's urgent. We hold two openings every weekday for this. <a href="tel:+19195550168">(919) 555-0168</a></p>
+    </div>
+    <dl class="casos">
+      <div><dt>Knocked-out adult tooth</dt><dd>Hold it by the white part. Put it back in place, or keep it in milk, and come in right away. Minutes matter.</dd></div>
+      <div><dt>Broken tooth</dt><dd>Rinse with warm water, use a cold pack on the cheek and bring the piece with you.</dd></div>
+      <div><dt>Swelling with fever, or trouble breathing or swallowing</dt><dd>Don't wait for us. Go to an emergency room or call 911.</dd></div>
+    </dl>
+  </section>
+
+  <section id="book" data-kit-local="booking">
+    <div>
+      <h2>Book a visit</h2>
+      <p>Monday to Thursday 8am to 6pm, Friday until 1pm. We call you back the same working day to agree on a time.</p>
+    </div>
+    <form data-kit-form data-kit-local="booking_form" action="#" method="post">
+      <label>Name <input name="name" autocomplete="name" required></label>
+      <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>I need <select name="treatment" id="f-t"><option value="checkup">Check-up and cleaning</option><option value="filling">A filling</option><option value="removal">A tooth removed</option><option value="crown">A crown</option><option value="other">Something else</option></select></label>
+      <label>Dental plan <select name="plan" id="f-p"><option value="sim">I have one</option><option value="nao">I don't have one</option></select></label>
+      <button class="botao" type="submit">Book a visit</button>
+      <p class="saude">Please keep medical details for the call.</p>
+      <p class="enviado" role="status" hidden></p>
+    </form>
+  </section>
+
+  <section id="faq" data-kit-local="faq">
+    <h2>Before you book</h2>
+    <div>
+      <details open><summary>Can the price change once I'm in the chair?</summary><p>Only if we find something the exam didn't show. Then we stop, show you and give you a new number. You decide before we go on.</p></details>
+      <details><summary>I don't have a plan. Can I split the payment?</summary><p>Yes. Anything over $300 can go in three equal monthly payments with no interest.</p></details>
+      <details><summary>What does a yearly limit mean?</summary><p>It's the most your plan pays in a year. Once it's used up, the rest is yours until the plan renews, so timing a crown can save you money.</p></details>
+      <details><summary>Do you see children?</summary><p>From age three. Bring them to your own cleaning first, so the room is familiar.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p><strong>Marlowe Street Dental</strong> · Raleigh, NC · <a href="tel:+19195550168">(919) 555-0168</a></p>
+  <p>Fictional practice, designed and built by Mauricio Rodrigues. Photos from Unsplash.</p>
+</footer>
+
+<script>
+(function () {
+  var d = document, $ = function (i) { return d.getElementById(i); };
+  var T = {
+    checkup: { nome: 'a check-up', preco: 210, pct: 1, tipo: 'preventive care' },
+    filling: { nome: 'a filling', preco: 240, pct: .8, tipo: 'basic work' },
+    removal: { nome: 'a removal', preco: 230, pct: .8, tipo: 'basic work' },
+    crown: { nome: 'a crown', preco: 1400, pct: .5, tipo: 'major work' }
+  };
+  var usd = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+  var val = function (n) { return d.querySelector('[name=' + n + ']:checked').value; };
+  function calc() {
+    var t = T[val('t')], tem = val('p') === 'sim', uso = +$('uso').value;
+    var franquia = t.pct === 1 ? 0 : 50;
+    var cheio = tem ? t.pct * (t.preco - franquia) : 0;
+    var plano = Math.min(cheio, 1500 - uso), voce = t.preco - plano;
+    $('uso-v').textContent = usd(uso);
+    $('campo-uso').hidden = !tem; $('l-plano').hidden = !tem;
+    $('rotulo').textContent = 'Your part of ' + t.nome;
+    $('v-voce').textContent = usd(voce); $('v-preco').textContent = usd(t.preco); $('v-plano').textContent = usd(plano);
+    $('b-plano').style.width = plano / t.preco * 100 + '%';
+    $('porque').textContent = !tem ? (voce > 300 ? 'Or three monthly payments of ' + usd(voce / 3) + ', no interest.' : 'One price, paid on the day.')
+      : plano < cheio ? 'Your plan would pay ' + usd(cheio) + ', but only ' + usd(1500 - uso) + ' is left this year. If it can wait for the renewal, we will tell you.'
+      : t.pct === 1 ? 'Plans usually cover ' + t.tipo + ' in full.'
+      : 'The plan covers ' + t.pct * 100 + '% of ' + t.tipo + ', after the $50 deductible.';
+  }
+  $('cost').addEventListener('input', calc); calc();
+  $('levar').addEventListener('click', function () { $('f-t').value = val('t'); $('f-p').value = val('p'); });
+  d.querySelector('form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var o = this.querySelector('.enviado');
+    o.hidden = false;
+    o.textContent = 'This is a concept page, so nothing was sent. On a live site the front desk gets this request with the ad that brought it.';
+  });
+})();
+</script>
+</body>
+</html>
