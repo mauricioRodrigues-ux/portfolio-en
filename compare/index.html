@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two pages for the same company: which would you use?</title>
+<meta name="description" content="Two landing pages with the same company, prices and offer. Tell me which one you would send your ads to.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root { --cor-texto: #1c1f22; --cor-texto-suave: #555c63; --t-1: clamp(1.7rem, 1.3rem + 1.6vw, 2.5rem); }
+main { max-width: 1120px; margin: 0 auto; padding: 1.6rem var(--espaco) 2.5rem; }
+h1 { margin: 0 0 .4rem; } h2 { font-size: 1.2rem; margin: 0 0 .6rem; }
+main > p { margin: 0; max-width: none; }
+.par { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 1.4rem 0 1.5rem; }
+.telas { display: grid; grid-template-columns: 2.186fr .462fr; gap: .5rem; }
+.telas img { display: block; width: 100%; height: auto; border: 1px solid #c9ced3; border-radius: 5px; }
+.abrir { display: inline-block; margin-top: .8rem; padding: .65em 1.1em; border: 2px solid #1c1f22; border-radius: 6px; font-weight: 700; color: #1c1f22; text-decoration: none; }
+.abrir:hover { background: #1c1f22; color: #fff; }
+.pergunta { font-size: 1.15rem; font-weight: 700; }
+@media (max-width: 700px) { .par { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Same company, two pages. Which would you use?</h1>
+  <p>Both sell the same service at the same price, with the same phone number and form. The company is fictional.</p>
+  <div class="par">
+    <article id="blue">
+      <h2>Blue page</h2>
+      <a class="telas" href="../examples/hvac-b/" tabindex="-1" aria-hidden="true"><img src="../img/blue-wide.webp" width="1366" height="625" alt=""><img class="fone" src="../img/blue-phone.webp" width="390" height="844" alt=""></a>
+      <a class="abrir" href="../examples/hvac-b/">Open the blue page</a>
+    </article>
+    <article id="green">
+      <h2>Green page</h2>
+      <a class="telas" href="../examples/hvac/" tabindex="-1" aria-hidden="true"><img src="../img/green-wide.webp" width="1366" height="625" alt=""><img class="fone" src="../img/green-phone.webp" width="390" height="844" alt=""></a>
+      <a class="abrir" href="../examples/hvac/">Open the green page</a>
+    </article>
+  </div>
+  <p class="pergunta">If you were paying for the ads, which one would you send people to? What made you pick it?</p>
+  <p>Reply to my message with "blue" or "green" and one line about why. There's no right answer.</p>
+</main>
+<script>
+/* ?o=2 mostra a verde primeiro: alternar entre as pessoas tira a vantagem de vir antes */
+if (new URLSearchParams(location.search).get('o') === '2') { var p = document.querySelector('.par'); p.insertBefore(document.getElementById('green'), p.firstElementChild); }
+</script>
+</body>
+</html>
