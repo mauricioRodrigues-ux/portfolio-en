@@ -20,11 +20,11 @@ main > #try { background: var(--petroleo); color: #fff; display: grid; grid-temp
 .abre p { color: #dbe8ea; font-size: 1.1rem; }
 .abre .convite { color: var(--sinal); font-weight: 700; margin: 1.5rem 0 0; }
 .banca { background: #fff; color: var(--cor-texto); border-radius: var(--raio); padding: clamp(1.1rem, 2.4vw, 1.6rem); }
-fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1.45fr 1fr; }
 legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
 .origem input { position: absolute; opacity: 0; }
 .origem label { position: relative; cursor: pointer; }
-.origem span { display: block; text-align: center; padding: .55rem .3rem; border: 1px solid var(--petroleo); margin-left: -1px; font-size: .95rem; }
+.origem span { display: block; text-align: center; padding: .55rem .3rem; border: 1px solid var(--petroleo); margin-left: -1px; font-size: .95rem; white-space: nowrap; }
 .origem label:first-of-type span { border-radius: var(--raio) 0 0 var(--raio); margin-left: 0; }
 .origem label:last-of-type span { border-radius: 0 var(--raio) var(--raio) 0; }
 .origem input:checked + span { background: var(--petroleo); color: #fff; font-weight: 700; }
@@ -46,16 +46,16 @@ code { font: 500 .9em "Spline Sans Mono", ui-monospace, monospace; background: #
 .provas { display: grid; gap: 1.25rem; justify-items: start; }
 figure { margin: 0; }
 figure img { border: 1px solid var(--cor-linha); border-radius: var(--raio); }
+figure .metade { width: 230px; }
 figcaption { font-size: var(--t-pequeno); color: var(--cor-texto-suave); margin-top: .5rem; max-width: 46ch; }
 
 #work { background: var(--papel); display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem clamp(1.5rem, 3.5vw, 3rem); }
-#work h2, .real { grid-column: 1 / -1; margin: 0; max-width: none; }
+#work h2 { grid-column: 1 / -1; margin: 0; max-width: none; }
 .tela img { width: 100%; aspect-ratio: 1093 / 490; object-fit: cover; object-position: top; border-radius: var(--raio); border: 1px solid var(--cor-linha); }
 .tela:hover img { border-color: var(--petroleo); }
 #work h3 { margin: .9rem 0 .3rem; }
 #work article p { margin: 0 0 .4rem; }
 .tipo { font-size: var(--t-pequeno); color: var(--cor-texto-suave); }
-.real { border-top: 1px solid var(--cor-linha); padding-top: 1rem; }
 
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; vertical-align: top; padding: .8rem 1.75rem .8rem 0; border-bottom: 1px solid var(--cor-linha); }
