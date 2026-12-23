@@ -1,0 +1,59 @@
+/* Página para agências e designers. Usa base.css e portfolio.css do portfólio; aqui só o que é novo. */
+main > #report { background: var(--petroleo); color: #fff; display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(2rem, 4.5vw, 4rem); align-items: center; padding-block: clamp(1.5rem, 1.1rem + 1vw, 2rem); }
+#report :focus-visible { outline-color: var(--sinal); }
+.nome { display: block; margin-top: 1.5rem; font-weight: 700; color: var(--sinal); }
+.nome input { display: block; width: 100%; max-width: 22rem; margin-top: .45rem; padding: .75rem .85rem; font: 500 1.05rem/1.3 var(--fonte-texto); color: var(--tinta); background: #fff; border: 0; border-radius: var(--raio); }
+
+.folha { background: #fff; color: var(--cor-texto); padding: clamp(1.1rem, 2vw, 1.6rem); border-radius: 2px; }
+.folha .de { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.8rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 0; padding-bottom: .8rem; border-bottom: 3px solid var(--petroleo); overflow-wrap: anywhere; }
+.folha .sobre { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .6rem 1.5rem; margin: .8rem 0 .5rem; }
+.folha .sobre p { margin: 0; line-height: 1.35; font-size: .95rem; }
+.fase { display: inline-flex; }
+.fase button { font: 700 .9rem/1.2 var(--fonte-texto); padding: .6rem .75rem; min-height: 44px; border: 1px solid var(--petroleo); background: #fff; color: var(--petroleo); cursor: pointer; }
+.fase button:first-child { border-radius: var(--raio) 0 0 var(--raio); }
+.fase button:last-child { border-radius: 0 var(--raio) var(--raio) 0; margin-left: -1px; }
+.fase button[aria-pressed=true] { background: var(--petroleo); color: #fff; }
+.folha table { display: table; table-layout: fixed; }
+.folha thead { position: static; clip-path: none; }
+.folha tbody { display: table-row-group; }
+.folha tr { display: table-row; }
+.folha th, .folha td { display: table-cell; padding: .5rem .4rem .5rem 0; font-size: .92rem; line-height: 1.3; border-bottom: 1px solid var(--cor-linha); width: auto !important; }
+.folha thead th { font-size: .8125rem; vertical-align: bottom; border-bottom: 1px solid var(--cor-texto-suave); }
+.folha thead th:first-child { width: 34% !important; }
+.folha tbody th { font-weight: 500; }
+.folha td::before { content: none; }
+.falta { font-weight: 700; color: #9c2f1c; }
+.dobro { font-weight: 700; background: #f9e3a8; padding: .1em .35em; margin-left: -.35em; border-radius: 3px; }
+.placar { margin: .9rem 0 0; font-size: 1.1rem; font-weight: 700; line-height: 1.35; }
+.contato { margin: .5rem 0 0; font-size: .875rem; color: var(--cor-texto-suave); }
+#report .legenda { grid-column: 2; margin: -.8rem 0 0; font-size: .875rem; color: #dbe8ea; }
+#report .legenda { margin-top: calc(-1 * clamp(1.4rem, 3.8vw, 3.35rem)); max-width: none; }
+#report .legenda a { color: var(--sinal); }
+
+#take .preco { font-weight: 700; white-space: nowrap; }
+#take td:nth-child(3), #take td:nth-child(4) { width: auto; }
+#take td:nth-child(2) { width: 30%; } #take td:nth-child(3) { width: 34%; }
+#take .notas p { margin: 0 0 .4rem; max-width: none; }
+#take .notas { margin-top: 1.2rem; }
+
+#steps { background: var(--papel); display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(1.5rem, 5vw, 4.5rem); }
+#steps ol { margin: 0; padding: 0 0 0 1.4rem; }
+#steps li { padding: 0 0 1.1rem .5rem; } #steps li:last-child { padding-bottom: 0; }
+#steps li::marker { font-weight: 800; color: var(--petroleo); }
+
+#questions { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(1.5rem, 5vw, 4.5rem); }
+#questions details p { margin: .6rem 0 .2rem; }
+#questions summary { font-size: 1.05rem; padding: .2rem 0; }
+
+#how a { color: var(--sinal); font-weight: 700; }
+
+@media (max-width: 860px) {
+  main > #report, #steps, #questions { grid-template-columns: 1fr; }
+  #report .legenda { grid-column: 1; margin-top: -1.2rem; }
+  #steps h2, #questions h2 { margin-bottom: 0; }
+}
+@media (max-width: 640px) {
+  .folha th, .folha td { font-size: .84rem; padding-right: .25rem; }
+  .folha thead th { font-size: .75rem; }
+  #take td, #take tbody th { width: auto !important; }
+}

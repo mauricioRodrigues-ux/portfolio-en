@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad tracking for agencies and designers | Mauricio Rodrigues</title>
+<meta name="description" content="Ad tracking checks, setup and landing pages for small agencies and freelance designers, delivered under your name with a test report your client can read.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a2a32">
+<meta property="og:type" content="website">
+<meta property="og:title" content="You keep the client. I do the tracking.">
+<meta property="og:description" content="Ad tracking and landing pages for small agencies and designers, delivered under your name.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a2a32'/%3E%3Cpath d='M7 24V9l9 9 9-9v15' fill='none' stroke='%23f4c145' stroke-width='3.500'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../portfolio.css">
+<link rel="stylesheet" href="agencies.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="../">Mauricio Rodrigues</a>
+  <nav aria-label="Sections">
+    <a href="#take">Prices</a>
+    <a href="#steps">How it works</a>
+    <a href="#work">Work</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</header>
+
+<main>
+  <section id="report">
+    <div class="abre">
+      <h1>You keep the client. I do the tracking.</h1>
+      <p>I check and set up ad tracking for small agencies and freelance designers, and build landing pages that come with it. Your client gets a report they can read, with your name at the top.</p>
+      <label class="nome">Your agency or studio
+        <input id="nome" type="text" maxlength="40" autocomplete="organization" placeholder="Type the name">
+      </label>
+    </div>
+
+    <div class="folha" aria-live="polite">
+      <p class="de" id="de">Your agency</p>
+      <div class="sobre">
+        <p><strong>Tracking test report</strong><br>Client: Harlow &amp; Pike</p>
+        <div class="fase" role="group" aria-label="Which test to show">
+          <button type="button" data-f="0" aria-pressed="true">First test</button>
+          <button type="button" data-f="1" aria-pressed="false">After the fix</button>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th scope="col">What we pressed</th><th scope="col">Analytics</th><th scope="col">Google Ads</th><th scope="col">Meta</th></tr></thead>
+        <tbody id="linhas"></tbody>
+      </table>
+      <p class="placar" id="placar"></p>
+      <p class="contato">Questions about this report? Write to <span id="de2">your agency</span>.</p>
+    </div>
+    <p class="legenda">Sample with a fictional client. Real ones show a screenshot of every row. <a href="../#proof">See my tests</a></p>
+  </section>
+
+  <section id="take">
+    <h2>What you can hand me</h2>
+    <table>
+      <thead><tr><th scope="col"></th><th scope="col">When</th><th scope="col">What you get back</th><th scope="col">Time</th><th scope="col">Your price</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Tracking check</th><td data-r="When">Your client asks which ad brought the call, and nobody is sure</td><td data-r="What you get back">The report above: what is recorded, what goes missing, what counts twice, and what to fix first</td><td data-r="Time">3 days</td><td data-r="Your price" class="preco">$150</td></tr>
+        <tr><th scope="row">Tracking setup</th><td data-r="When">You're launching a site, or the ads are about to start</td><td data-r="What you get back">Calls, forms and bookings recorded in Google Analytics, Google Ads and Meta, tested, with a list of everything installed</td><td data-r="Time">5 days</td><td data-r="Your price" class="preco">$300</td></tr>
+        <tr><th scope="row">Landing page</th><td data-r="When">The ads point to a home page and the client wants more from them</td><td data-r="What you get back">One page designed, written and built, with the full setup, two rounds of changes and a second full test 30 days later</td><td data-r="Time">7 days</td><td data-r="Your price" class="preco">$800</td></tr>
+      </tbody>
+    </table>
+    <div class="notas">
+      <p>You charge your client whatever you want. I don't ask, and I don't publish it.</p>
+      <p>Start with a check and go ahead with the setup within 15 days, and the $150 comes off the price.</p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <h2>Your client never hears from me</h2>
+    <ol>
+      <li><strong>You send me the site</strong> and what counts as a lead: a call, a form, a booking.</li>
+      <li><strong>I answer in writing within one working day</strong> with the scope, a fixed price and a delivery date.</li>
+      <li><strong>I work in accounts that belong to your client.</strong> You add me as a user, and you remove me when we're done.</li>
+      <li><strong>You get the finished report,</strong> the screenshots and a list of what I installed, ready to forward.</li>
+    </ol>
+  </section>
+
+  <section id="work">
+    <h2>Pages to click around in</h2>
+    <article>
+      <a class="tela" href="../examples/hvac/"><img loading="lazy" src="../img/hvac.webp" width="1093" height="554" alt="Harlow & Pike page: AC and furnace repair in Dayton"></a>
+      <div><h3><a href="../examples/hvac/">Harlow &amp; Pike, heating and air</a></h3><p>Works out with the visitor if the AC is worth fixing, then sends the numbers with the booking.</p><p class="tipo">Concept project</p></div>
+    </article>
+    <article>
+      <a class="tela" href="../examples/movers/"><img loading="lazy" src="../img/movers.webp" width="1093" height="554" alt="Pell & Daughters page: movers in Boise"></a>
+      <div><h3><a href="../examples/movers/">Pell &amp; Daughters Moving</a></h3><p>Visitors add their furniture, watch the truck fill up and see the most they'd pay.</p><p class="tipo">Concept project</p></div>
+    </article>
+    <article>
+      <a class="tela" href="../examples/dentist/"><img loading="lazy" src="../img/dentist.webp" width="1093" height="554" alt="Marlowe Street Dental page"></a>
+      <div><h3><a href="../examples/dentist/">Marlowe Street Dental</a></h3><p>Visitors pick a treatment, with or without a plan, and see their part of the bill before booking.</p><p class="tipo">Concept project</p></div>
+    </article>
+  </section>
+
+  <section id="questions">
+    <h2>Before you hand me a client</h2>
+    <div>
+      <details open><summary>Will my client know you exist?</summary><p>Not from me. My name isn't on the page, in the code or in the report, and I never contact your client.</p></details>
+      <details><summary>We build in Webflow, Framer, Squarespace or WordPress. Does it work?</summary><p>For tracking, yes, as long as the site's plan lets you add custom code. I test on the real site before I call it done. Landing pages I build as plain HTML files that you can host anywhere.</p></details>
+      <details><summary>What about booking tools?</summary><p>It depends on the tool. Some tell the site when a booking is finished and some don't. I'll tell you which kind your client has before you pay for a setup.</p></details>
+      <details><summary>What if something stops working?</summary><p>If anything I installed stops on its own within 30 days, I fix it at no cost. Changes made to the site afterwards aren't covered.</p></details>
+      <details><summary>Do you take dentists and clinics?</summary><p>Yes, but the Meta pixel only goes in after your client agrees in writing. Health sites have stricter privacy rules in the US.</p></details>
+      <details><summary>What don't you do?</summary><p>I don't run the ads and I don't promise more leads. I make sure you and your client can see which ads bring them.</p></details>
+    </div>
+  </section>
+
+  <section id="how">
+    <img loading="lazy" src="../img/mauricio.webp" width="288" height="288" alt="Mauricio Rodrigues">
+    <div>
+      <h2>Send me one client site</h2>
+      <p>I'm Mauricio. I spent a year and a half running Google and Meta ads and tracking at a marketing agency, so I've been on your side of the question "which ad was it?"</p>
+      <p>I work in writing, with short screen recordings when something is easier to show. The contract and the payment go through Contra.</p>
+      <p><strong>Reply to the message that brought you here,</strong> or <a href="https://contra.com/mauricio_rodrigues_bwtgo9x0">write to me on Contra</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><p>Mauricio Rodrigues</p></footer>
+
+<script>
+(function () {
+  var d = document, $ = function (i) { return d.getElementById(i); };
+  // r = recorded, f = missing, t = counted twice. Ordem: Analytics, Ads, Meta. Exemplo fictício.
+  var LINHAS = [
+    ['Call button, header', 'rrf', 'rrr'],
+    ['Call button, footer', 'fff', 'rrr'],
+    ['Quote form', 'rtr', 'rrr'],
+    ['Booking tool', 'fff', 'rrr'],
+    ['Email link', 'rff', 'rrr']
+  ];
+  var TXT = { r: ['', 'Recorded'], f: ['falta', 'Missing'], t: ['dobro', 'Twice'] };
+  var fase = 0;
+  function pinta() {
+    var corpo = $('linhas'), n = { r: 0, f: 0, t: 0 };
+    corpo.textContent = '';
+    LINHAS.forEach(function (l) {
+      var tr = d.createElement('tr'), th = d.createElement('th');
+      th.scope = 'row'; th.textContent = l[0]; tr.append(th);
+      l[1 + fase].split('').forEach(function (k) {
+        var td = d.createElement('td'), s = d.createElement('span');
+        n[k]++; s.className = TXT[k][0]; s.textContent = TXT[k][1]; td.append(s); tr.append(td);
+      });
+      corpo.append(tr);
+    });
+    var total = n.r + n.f + n.t;
+    $('placar').textContent = fase ? 'All ' + total + ' signals arrived. None counted twice.' : n.f + ' of ' + total + ' signals went missing and ' + n.t + ' counted twice.';
+    d.querySelectorAll('[data-f]').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.f === fase); });
+  }
+  function nome(v) {
+    v = v.replace(/\s+/g, ' ').trim().slice(0, 40);
+    $('de').textContent = v || 'Your agency'; $('de2').textContent = v || 'your agency';
+  }
+  // O link que vai na mensagem abre com o nome da agência: ?for=Nome
+  var de = new URLSearchParams(location.search).get('for');
+  if (de) { $('nome').value = de.slice(0, 40); nome(de); }
+  $('nome').addEventListener('input', function () { nome(this.value); });
+  d.querySelector('.fase').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-f]'); if (b) { fase = +b.dataset.f; pinta(); }
+  });
+  pinta();
+})();
+</script>
+</body>
+</html>
