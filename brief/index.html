@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project brief | Mauricio Rodrigues</title>
+<meta name="description" content="The questions I need answered before I start your page or your ad tracking.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a2a32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a2a32'/%3E%3Cpath d='M7 24V9l9 9 9-9v15' fill='none' stroke='%23f4c145' stroke-width='3.500'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../portfolio.css">
+<link rel="stylesheet" href="brief.css">
+</head>
+<body>
+
+<header class="topo"><a class="marca" href="../">Mauricio Rodrigues</a></header>
+
+<main class="folha">
+  <aside>
+    <h1>Tell me about the job</h1>
+    <p>Short answers are fine. When you're done, copy everything and paste it in our chat.</p>
+    <nav aria-label="Parts of the brief"><ol id="partes"></ol></nav>
+    <p class="obs">Your answers are saved in this browser only. I see them when you send them to me.</p>
+  </aside>
+
+  <form id="brief" autocomplete="off" novalidate>
+    <section class="parte" id="job">
+      <h2>What we're making</h2>
+      <fieldset class="q opcoes" data-l="Project" data-need>
+        <legend>Pick the one we agreed on</legend>
+        <label><input type="radio" name="tipo" value="page"><span>Landing page</span></label>
+        <label><input type="radio" name="tipo" value="site"><span>Website</span></label>
+        <label><input type="radio" name="tipo" value="setup"><span>Tracking setup</span></label>
+        <label><input type="radio" name="tipo" value="check"><span>Tracking check</span></label>
+      </fieldset>
+    </section>
+
+    <section class="parte" id="business">
+      <h2>Your business</h2>
+      <div class="q" data-need><label for="nome">Business name</label><input id="nome" type="text" maxlength="80"></div>
+      <div class="q" data-need><label for="faz">What do you do, in one sentence?</label><p class="dica" id="faz-d">The way you'd say it to a neighbor.</p><textarea id="faz" rows="2" aria-describedby="faz-d"></textarea></div>
+      <div class="q" data-need data-for="page site"><label for="onde">Where do you work?</label><p class="dica" id="onde-d">Your city and the areas you cover, or "online".</p><textarea id="onde" rows="2" aria-describedby="onde-d"></textarea></div>
+      <div class="q" data-need data-for="setup check"><label for="alvo">Address of the site I'll work on</label><input id="alvo" type="text" inputmode="url" placeholder="www."></div>
+      <div class="q" data-for="page site"><label for="links">Links to your current site, Google profile and social pages <i>optional</i></label><textarea id="links" rows="2"></textarea></div>
+      <fieldset class="q opcoes" data-l="Customers are in" data-need>
+        <legend>Where are your customers?</legend>
+        <p class="dica">Some places require a cookie notice.</p>
+        <label><input type="checkbox" name="pais" value="United States"><span>United States</span></label>
+        <label><input type="checkbox" name="pais" value="Canada"><span>Canada</span></label>
+        <label><input type="checkbox" name="pais" value="United Kingdom"><span>United Kingdom</span></label>
+        <label><input type="checkbox" name="pais" value="European Union"><span>European Union</span></label>
+        <label><input type="checkbox" name="pais" value="Somewhere else"><span>Somewhere else</span></label>
+      </fieldset>
+      <fieldset class="q opcoes" data-l="Health business" data-need>
+        <legend>Is it a health business?</legend>
+        <p class="dica">Dentist, clinic, therapy, pharmacy and so on.</p>
+        <label><input type="radio" name="saude" value="Yes"><span>Yes</span></label>
+        <label><input type="radio" name="saude" value="No"><span>No</span></label>
+        <p class="nota" id="saude-nota" hidden>Health sites have stricter privacy rules. I won't add the Meta pixel until we agree in writing on what it can record.</p>
+      </fieldset>
+    </section>
+
+    <section class="parte" id="content" data-for="page site">
+      <h2>What goes on it</h2>
+      <fieldset class="q opcoes" data-l="Visitor should" data-need>
+        <legend>What should a visitor do?</legend>
+        <label><input type="checkbox" name="acao" value="Call"><span>Call</span></label>
+        <label><input type="checkbox" name="acao" value="Text or WhatsApp"><span>Text or WhatsApp</span></label>
+        <label><input type="checkbox" name="acao" value="Fill out a form"><span>Fill out a form</span></label>
+        <label><input type="checkbox" name="acao" value="Book online"><span>Book online</span></label>
+        <label><input type="checkbox" name="acao" value="Buy"><span>Buy</span></label>
+      </fieldset>
+      <div class="q" data-need><label for="destino">Where should those go?</label><p class="dica" id="destino-d">The phone number, email or booking link to use.</p><textarea id="destino" rows="2" aria-describedby="destino-d"></textarea></div>
+      <div class="q" data-need><label for="servicos">Up to three things you want to sell more of</label><textarea id="servicos" rows="3"></textarea></div>
+      <div class="q" data-need data-for="site"><label for="paginas">Which pages do you need?</label><p class="dica" id="paginas-d">Home, services, about, contact and so on.</p><textarea id="paginas" rows="2" aria-describedby="paginas-d"></textarea></div>
+      <div class="q" data-need><label for="porque">Why do people pick you?</label><p class="dica" id="porque-d">Only what we can stand behind: years in business, license, warranty, rating.</p><textarea id="porque" rows="3" aria-describedby="porque-d"></textarea></div>
+      <div class="q"><label for="duvidas">What do people ask before they buy? <i>optional</i></label><textarea id="duvidas" rows="3"></textarea></div>
+      <div class="q"><label for="precos">Prices or offers to show <i>optional</i></label><p class="dica" id="precos-d">Leave it blank to keep prices off.</p><textarea id="precos" rows="2" aria-describedby="precos-d"></textarea></div>
+    </section>
+
+    <section class="parte" id="look" data-for="page site">
+      <h2>How it looks</h2>
+      <fieldset class="q opcoes" data-l="Logo" data-need>
+        <legend>Do you have a logo?</legend>
+        <label><input type="radio" name="logo" value="Yes, attached in the chat"><span>Yes, I'll attach it</span></label>
+        <label><input type="radio" name="logo" value="No logo yet"><span>Not yet</span></label>
+      </fieldset>
+      <fieldset class="q opcoes" data-l="Photos" data-need>
+        <legend>Do you have photos of your own work?</legend>
+        <p class="dica">Phone photos are fine. Real beats perfect.</p>
+        <label><input type="radio" name="fotos" value="Yes, attached in the chat"><span>Yes, I'll attach them</span></label>
+        <label><input type="radio" name="fotos" value="No photos"><span>No</span></label>
+      </fieldset>
+      <div class="q"><label for="gosta">Sites you like, and what you like about them <i>optional</i></label><textarea id="gosta" rows="2"></textarea></div>
+      <div class="q"><label for="evitar">Anything you don't want? <i>optional</i></label><p class="dica" id="evitar-d">A color, a word, looking like a competitor.</p><textarea id="evitar" rows="2" aria-describedby="evitar-d"></textarea></div>
+    </section>
+
+    <section class="parte" id="accounts">
+      <h2>Ads and accounts</h2>
+      <p class="nota">Please don't send passwords, here or in the chat. I'll ask you to add me as a user, and you can remove me when we're done.</p>
+      <fieldset class="q opcoes" data-l="Advertises on" data-need>
+        <legend>Where do you advertise, or plan to?</legend>
+        <label><input type="checkbox" name="ads" value="Google"><span>Google</span></label>
+        <label><input type="checkbox" name="ads" value="Facebook or Instagram"><span>Facebook or Instagram</span></label>
+        <label><input type="checkbox" name="ads" value="Somewhere else"><span>Somewhere else</span></label>
+        <label><input type="checkbox" name="ads" value="No ads yet"><span>No ads yet</span></label>
+      </fieldset>
+      <div class="q" data-need data-for="setup check"><label for="lead">What counts as a new lead for you?</label><p class="dica" id="lead-d">A call, a form, a booking, a sale.</p><textarea id="lead" rows="2" aria-describedby="lead-d"></textarea></div>
+      <div class="q" data-need data-for="setup check"><label for="feito">What is the site built with?</label><p class="dica" id="feito-d">WordPress, Wix, Squarespace, Shopify. "Not sure" works too.</p><input id="feito" type="text" aria-describedby="feito-d"></div>
+      <div class="q" data-for="site setup check"><label for="ferramenta">Booking, form or chat tools on the site <i>optional</i></label><input id="ferramenta" type="text"></div>
+      <div class="contas">
+        <p class="rotulo">Which of these do you already have?</p>
+        <div class="q" data-need><label for="ga">Google Analytics</label><select id="ga"><option value="">Choose</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+        <div class="q" data-need><label for="gads">Google Ads</label><select id="gads"><option value="">Choose</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+        <div class="q" data-need><label for="meta">Meta Business account</label><select id="meta"><option value="">Choose</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+        <div class="q" data-need><label for="gtm">Google Tag Manager</label><select id="gtm"><option value="">Choose</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+      </div>
+      <div class="q" data-need data-for="page site"><label for="dominio">Web address for the page, and who can change its settings</label><p class="dica" id="dominio-d">Say "none yet" if you still need to buy one.</p><textarea id="dominio" rows="2" aria-describedby="dominio-d"></textarea></div>
+    </section>
+
+    <section class="parte" id="finish">
+      <h2>Last details</h2>
+      <div class="q" data-need><label for="quando">When do you need it?</label><p class="dica" id="quando-d">A date, or "no rush".</p><input id="quando" type="text" aria-describedby="quando-d"></div>
+      <div class="q" data-need><label for="aprova">Who gives the final yes?</label><p class="dica" id="aprova-d">One person keeps it quick.</p><input id="aprova" type="text" aria-describedby="aprova-d"></div>
+      <div class="q"><label for="mais">Anything else I should know? <i>optional</i></label><textarea id="mais" rows="3"></textarea></div>
+    </section>
+
+    <section class="envio" id="send">
+      <h2>Send it to me</h2>
+      <p id="falta" aria-live="polite"></p>
+      <div class="acoes-envio">
+        <button type="button" class="botao" id="copiar">Copy my answers</button>
+        <button type="button" class="leve" id="baixar">Download as a text file</button>
+      </div>
+      <p id="aviso" role="status"></p>
+      <details><summary>See what you're sending</summary><pre id="texto" tabindex="0"></pre></details>
+      <button type="button" class="limpar" id="limpar">Clear all answers</button>
+    </section>
+  </form>
+</main>
+
+<footer class="rodape"><p>Mauricio Rodrigues</p></footer>
+<script src="brief.js"></script>
+</body>
+</html>
