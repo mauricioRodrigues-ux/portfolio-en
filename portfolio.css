@@ -53,6 +53,7 @@ figcaption { font-size: var(--t-pequeno); color: var(--cor-texto-suave); margin-
 #work h2 { grid-column: 1 / -1; margin: 0; max-width: none; }
 .tela img { width: 100%; aspect-ratio: 1093 / 490; object-fit: cover; object-position: top; border-radius: var(--raio); border: 1px solid var(--cor-linha); }
 .tela:hover img { border-color: var(--petroleo); }
+#work .principal { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(1.25rem, 2.5vw, 2.25rem); align-items: center; margin-bottom: .75rem; }
 #work h3 { margin: .9rem 0 .3rem; }
 #work article p { margin: 0 0 .4rem; }
 .tipo { font-size: var(--t-pequeno); color: var(--cor-texto-suave); }
@@ -77,6 +78,7 @@ main > #how { background: var(--petroleo); color: #fff; display: grid; grid-temp
   .abre .convite { margin-top: 1rem; }
   .registro div { grid-template-columns: 1fr; gap: .1rem; min-height: 4.4rem; }
   #work { grid-template-columns: 1fr; }
+  #work .principal { grid-template-columns: 1fr; gap: 0; }
   thead { position: absolute; clip-path: inset(50%); }
   table, tbody { display: block; }
   tr { display: grid; padding: .8rem 0; border-bottom: 1px solid var(--cor-linha); }
